@@ -20,7 +20,7 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 - Unity 2019 LTS (2019.4.22f1で動作確認済み)
 - OS: v1.0 では Windowsのみ対応しています。macOSは追って対応予定です(※1)。
 
-※1) テクスチャインポータがネイティブプラグインで実装されておりmacOS固有の対応が必要になるため初版はWindowsのみのリリースとさせていただきました。
+※1) テクスチャインポータがネイティブプラグインで実装されておりmacOS固有の対応が必要になるため、初版はWindowsのみの先行リリースとさせていただきました。
 
 ## <a name="download">ダウンロード
 
@@ -49,7 +49,7 @@ Issue の投稿内容は即時**一般公開**されますので、個人情報�
 Titleにバージョン番号(vX.X.X) と概要を記入し、Leave a comment に詳細を記入します。  
 [Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
   - <a href="https://github.com/OPTPiX/IndexColorShaderForUnity/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
-![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
+![New Issueボタン](https://user-images.githubusercontent.com/5088135/127095480-3f442b22-f16d-45fe-b519-4eda52347cb9.png)
 
 - 再現データの送付について
   - ウェブテクノロジの専用メールアドレス `github-optpix@webtech.co.jp` 宛てにファイル添付で送付していただくか、任意のクラウドストレージにアップロードされたURLをお送りください。
