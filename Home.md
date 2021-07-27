@@ -31,6 +31,8 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 #### バイリニアフィルタ
 
+テクスチャの拡大縮小時にバイリニアフィルタリングを指定できます。
+
 |無し|有り|
 |--|--|
 |<img src="https://user-images.githubusercontent.com/5088135/127129445-8dac466a-1fab-44dd-8c11-bb3ff0bb49e2.png" width="275" height="317"> | <img src="https://user-images.githubusercontent.com/5088135/127129448-f65d9958-9599-4324-998e-fb064031f0c7.png" width="275" height="317"> |
