@@ -35,6 +35,8 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 |--|--|
 |<img src="https://user-images.githubusercontent.com/5088135/127129445-8dac466a-1fab-44dd-8c11-bb3ff0bb49e2.png" width="275" height="317"> | <img src="https://user-images.githubusercontent.com/5088135/127129448-f65d9958-9599-4324-998e-fb064031f0c7.png" width="275" height="317"> |
 
+#### サンプルの[ダウンロード](Home#sample)
+
 ## <a name="license">ライセンス
 
 本プログラムのライセンスについては[LICENSE](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/master/LICENSE)をご覧ください。  
@@ -48,16 +50,16 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 ## <a name="download">ダウンロード
 
-#### 最新のUnityパッケージ
+#### 最新のソースファイル
 
-- [UnityPackage](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/main/ICS_for_Unity_v1.0.00.unitypackage?raw=true)
+- [UnityPackage形式](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/main/ICS_for_Unity_v1.0.00.unitypackage?raw=true)
+- [zip形式](https://github.com/OPTPiX/IndexColorShaderForUnity/releases/latest) `Assets → Source code(zip)` をダウンロードしてください。
 
-#### ソースファイル
+#### <a name="sample">サンプル
+- [UnityPackage形式](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/main/ICS_for_Unity_Sample.unitypackage?raw=true)
+- [サンプルを含むブランチ](https://github.com/OPTPiX/IndexColorShaderForUnity/tree/sampledevelop)
 
-下記リンク先より `Assets → Source code(zip)` をダウンロードしてください。
-
-- [最新版](https://github.com/OPTPiX/IndexColorShaderForUnity/releases/latest)
-- [過去のバージョン](https://github.com/OPTPiX/IndexColorShaderForUnity/releases)
+#### [リリース一覧](https://github.com/OPTPiX/IndexColorShaderForUnity/releases)
 
 ## <a name="usage">使用手順
 
