@@ -1,4 +1,5 @@
 ## [概要](https://github.com/OPTPiX/IndexColorShaderForUnity/wiki#about)
+### [デモ](https://github.com/OPTPiX/IndexColorShaderForUnity/wiki#demo)
 ### [ライセンス](https://github.com/OPTPiX/IndexColorShaderForUnity/wiki#LICENSE)
 ### [動作環境](https://github.com/OPTPiX/IndexColorShaderForUnity/wiki#environment)
 ### [ダウンロード](https://github.com/OPTPiX/IndexColorShaderForUnity/wiki#download)
