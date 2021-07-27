@@ -1,0 +1,70 @@
+# OPTPiX IndexColorShader for Unity
+
+## <a name="about">概要
+
+OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカラーのテクスチャを利用可能にするアセットです。  
+インポータで生成されたマテリアルを指定することで任意の描画オブジェクトでインデックスカラーを使用することができます。
+
+### 特徴
+
+1. パレットチェンジ（動的に任意のパレットデータに変更）できます。
+1. テクスチャスケール時のBilinearフィルタに対応しています。
+1. Unityの標準インポータを経由しないため、パレット内の色の並び順が維持されインポート時間も短縮されています。
+
+## <a name="license">ライセンス
+
+本プログラムのライセンスについては[LICENSE](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/master/LICENSE)をご覧ください。  
+
+## <a name="environment">Unity Editor の動作環境
+
+- Unity 2019 LTS (2019.4.22f1で動作確認済み)
+- OS: v1.0 では Windowsのみ対応しています。macOSは追って対応予定です(※1)。
+
+※1) テクスチャインポータがネイティブプラグインで実装されておりmacOS固有の対応が必要になるため初版はWindowsのみのリリースとさせていただきました。
+
+## <a name="download">ダウンロード
+
+[releases](https://github.com/OPTPiX/IndexColorShaderForUnity/releases) からアーカイブ(AssetsのSource code(zip))をダウンロードしてください。
+
+最新版は [こちら](https://github.com/OPTPiX/IndexColorShaderForUnity/releases/latest) です。
+
+## <a name="usage">使用手順
+
+- [ICSの導入からインデックスカラーテクスチャの表示まで](Usage)
+- [ICSスクリプトリファレンス](Script_Top)
+
+## <a name="support">サポート
+
+ご質問・ご要望・不具合報告については[Issue](https://github.com/OPTPiX/IndexColorShaderForUnity/issues/)で受け付けております。  
+Issue の投稿内容は即時**一般公開**されますので、個人情報や機密情報を記載しないようご注意ください。    
+
+非公開のお問い合わせを希望される方は[こちら](https://ssl.webtech.co.jp/form/inquiry_parse.php?_gl=1)からお寄せ下さい。
+
+### <a name="issue">ご質問・ご要望・不具合報告の投稿手順
+
+- **投稿前に**：GitHubのアカウントが必要です。  
+アカウントをお持ちでない場合、[こちらのGitHubチュートリアル](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
+
+- 投稿する  
+Titleにバージョン番号(vX.X.X) と概要を記入し、Leave a comment に詳細を記入します。  
+[Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
+  - <a href="https://github.com/OPTPiX/IndexColorShaderForUnity/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
+![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
+
+- 再現データの送付について
+  - ウェブテクノロジの専用メールアドレス `github-optpix@webtech.co.jp` 宛てにファイル添付で送付していただくか、任意のクラウドストレージにアップロードされたURLをお送りください。
+  - <a href="mailto:github-optpix@webtech.co.jp?subject=[ICSforUnity]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
+  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
+  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
+
+## <a name="inquiry">お問い合わせ
+
+ご意見・ご質問は [お問い合わせページ](https://ssl.webtech.co.jp/form/inquiry_parse.php?_gl=1)からお気軽にお寄せ下さい。
+
+========================================================
+
+株式会社ウェブテクノロジ  
+https://www.webtech.co.jp/  
+Copyright(C) Web Technology Corp.  
+
+========================================================
