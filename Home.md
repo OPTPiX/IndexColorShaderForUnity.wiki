@@ -1,4 +1,4 @@
-# OPTPiX IndexColorShader for Unity
+![ics_logo](https://user-images.githubusercontent.com/5088135/127095712-2b997e8f-975a-4b53-8f53-5949fb432911.png)
 
 ## <a name="about">概要
 
