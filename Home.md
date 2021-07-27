@@ -11,7 +11,7 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 1. テクスチャスケール時のBilinearフィルタに対応しています。
 1. Unityの標準インポータを経由しないため、パレット内の色の並び順が維持されインポート時間も短縮されています。
 
-## デモ
+## <a name="demo">デモ
 
 #### カラーバリエーション
 
