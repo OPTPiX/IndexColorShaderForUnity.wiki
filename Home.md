@@ -11,6 +11,24 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 1. テクスチャスケール時のBilinearフィルタに対応しています。
 1. Unityの標準インポータを経由しないため、パレット内の色の並び順が維持されインポート時間も短縮されています。
 
+## デモ
+
+#### カラーバリエーション
+
+複数のパレットを用意し、キャラクタ毎に色を替える例です。  
+<img src="https://user-images.githubusercontent.com/5088135/127124059-4d54cee2-d21d-43b8-8da4-617904664665.png" width="40%" height="40%">
+
+#### パレット間のトランジション
+
+パレットのカラー値を線形補間で滑らかに変化させています。  
+一部のカラーのみフェイドアウトさせるような事もできます。  
+<img src="https://user-images.githubusercontent.com/5088135/127124181-ca61b5e0-2e13-4ca1-b704-07ad1b8afe63.png" width="40%" height="40%">
+
+#### 入れ替えによるアニメーション
+
+応用例としてロボットに光が反射する様子をパレットの変更のみで行っています。  
+<img src="https://user-images.githubusercontent.com/5088135/127124082-037a39b2-3af1-41fe-a33d-52bd4e4d48cf.png" width="20%" height="20%">
+
 ## <a name="license">ライセンス
 
 本プログラムのライセンスについては[LICENSE](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/master/LICENSE)をご覧ください。  
