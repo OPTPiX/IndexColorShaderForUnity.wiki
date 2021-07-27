@@ -24,9 +24,10 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 ## <a name="download">ダウンロード
 
-[releases](https://github.com/OPTPiX/IndexColorShaderForUnity/releases) からアーカイブ(AssetsのSource code(zip))をダウンロードしてください。
+下記リンク先より `Assets → Source code(zip)` をダウンロードしてください。
 
-最新版は [こちら](https://github.com/OPTPiX/IndexColorShaderForUnity/releases/latest) です。
+- [最新版](https://github.com/OPTPiX/IndexColorShaderForUnity/releases/latest)
+- [過去のバージョン](https://github.com/OPTPiX/IndexColorShaderForUnity/releases)
 
 ## <a name="usage">使用手順
 
