@@ -8,6 +8,7 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 ### 特徴
 
 1. パレットチェンジ（動的に任意のパレットデータに変更）できます。
+  - https://user-images.githubusercontent.com/5088135/127119446-e13879d6-238b-465c-8739-19ef00cfb938.mp4
 1. テクスチャスケール時のBilinearフィルタに対応しています。
 1. Unityの標準インポータを経由しないため、パレット内の色の並び順が維持されインポート時間も短縮されています。
 
