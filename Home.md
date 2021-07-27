@@ -29,6 +29,12 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 応用例としてロボットに光が反射する様子をパレットの変更のみで行っています。  
 <img src="https://user-images.githubusercontent.com/5088135/127124082-037a39b2-3af1-41fe-a33d-52bd4e4d48cf.png" width="20%" height="20%">
 
+#### バイリニアフィルタ
+
+|無し|有り|
+|--|--|
+|<img src="https://user-images.githubusercontent.com/5088135/127129445-8dac466a-1fab-44dd-8c11-bb3ff0bb49e2.png" width="275" height="317"> | <img src="https://user-images.githubusercontent.com/5088135/127129448-f65d9958-9599-4324-998e-fb064031f0c7.png" width="275" height="317"> |
+
 ## <a name="license">ライセンス
 
 本プログラムのライセンスについては[LICENSE](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/master/LICENSE)をご覧ください。  
