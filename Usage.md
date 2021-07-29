@@ -50,7 +50,7 @@ IndexColorShader for Unity（以降「ICS」）は以下の方法で使用しま
    <img src="https://user-images.githubusercontent.com/5088135/127429638-caeb3106-747a-4db6-a0ec-bf616782aabe.png" width="40%" height="40%">
 
 1. Unityの上部メニュー[Tools]から、[IndexColorShader]-[Importer]を選択します。  
-   <img src="https://user-images.githubusercontent.com/5088135/127429833-f88c4626-9d5f-4055-89c3-f0ecf9fd516b.png" width="25%" height="25%">  
+   <img src="https://user-images.githubusercontent.com/5088135/127429833-f88c4626-9d5f-4055-89c3-f0ecf9fd516b.png" width="40%" height="40%">  
   ICSのインポータのウィンドウが開きます。  
    <img src="https://user-images.githubusercontent.com/5088135/127430055-55a7693a-f00b-4b5e-b69e-840ff6301b48.png" width="40%" height="40%">  
   インポータの設定については後述の「[インポータの設定](#Setting-Import)」を参照ください。  
