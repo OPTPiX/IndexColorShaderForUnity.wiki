@@ -72,7 +72,7 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 ご質問・ご要望・不具合報告については[Issue](https://github.com/OPTPiX/IndexColorShaderForUnity/issues/)で受け付けております。  
 Issue の投稿内容は即時**一般公開**されますので、個人情報や機密情報を記載しないようご注意ください。    
 
-非公開のお問い合わせを希望される方は[こちら](https://ssl.webtech.co.jp/form/inquiry_parse.php?_gl=1)からお寄せ下さい。
+非公開のお問い合わせを希望される方は[こちら](https://ssl.webtech.co.jp/form/inquiry_parse.php?ics)からお寄せ下さい。
 
 ### <a name="issue">ご質問・ご要望・不具合報告の投稿手順
 
@@ -93,7 +93,7 @@ Titleにバージョン番号(vX.X.X) と概要を記入し、Leave a comment �
 
 ## <a name="inquiry">お問い合わせ
 
-ご意見・ご質問は [お問い合わせページ](https://ssl.webtech.co.jp/form/inquiry_parse.php?_gl=1)からお気軽にお寄せ下さい。
+ご意見・ご質問は [お問い合わせページ](https://ssl.webtech.co.jp/form/inquiry_parse.php?ics)からお気軽にお寄せ下さい。
 
 ========================================================
 
