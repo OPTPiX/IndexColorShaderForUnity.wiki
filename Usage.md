@@ -17,6 +17,13 @@ IndexColorShader for Unity（以降「ICS」）は以下の方法で使用しま
 
 ## インストール方法
 
+#### A. パッケージでインポートする場合
+
+1. [ダウンロード](https://github.com/OPTPiX/IndexColorShaderForUnity/wiki#download)からパッケージを取得します。  
+2. [Unity公式の手順](https://docs.unity3d.com/ja/2018.4/Manual/AssetPackages.html#ImportingPackages) を参考にインポートしてください。  
+
+#### B. クローンまたはダウンロードzipを使う場合
+
 1. リポジトリをクローンか・ZIPでダウンロードします。  
   クローンもしくはZIPデータの展開対象フォルダは、Unityのプロジェクトとは別にしておくことを推奨します。  
 
