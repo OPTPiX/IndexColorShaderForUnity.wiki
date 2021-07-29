@@ -83,6 +83,10 @@ IndexColorShader for Unity（以降「ICS」）は以下の方法で使用しま
 1. 2で設置したGameObjectのScaleのXとY（MeshFilterに設定したのがPlaneの場合はXとZ）及びPositionを調節して、好みの大きさになるようにします。  
     この際に、カメラの位置・方向と、GameObjectの位置には注意してください（カメラの視錐台=視野の外にGameObjectがある場合、特にGameウィンドウ上には表示されません）。  
 
+**設定例**  
+
+<img src="https://user-images.githubusercontent.com/5088135/127431203-a4699380-f7fa-4a3c-915b-8139bcce8ac1.png" width="40%" height="40%">
+
 ※インポートしたデータについては、インポータの設定によっては、ファイル名の先頭に識別文字列が付加されている場合があります（デフォルトでは、パレットデータには「icsp_」・マテリアルには「iscm_」が付加される設定になっています）。  
 
 3のGameObjedctのサイズを調整する際の適した値については、後述の「[オブジェクトの描画サイズとカメラとの関係](#Usage-Scaling)」を参照してください。  
