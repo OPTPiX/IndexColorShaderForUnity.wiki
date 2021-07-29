@@ -52,7 +52,7 @@ IndexColorShader for Unity（以降「ICS」）は以下の方法で使用しま
 1. Unityの上部メニュー[Tools]から、[IndexColorShader]-[Importer]を選択します。  
    <img src="https://user-images.githubusercontent.com/5088135/127429833-f88c4626-9d5f-4055-89c3-f0ecf9fd516b.png" width="25%" height="25%">  
   ICSのインポータのウィンドウが開きます。  
-   <img src="https://user-images.githubusercontent.com/5088135/127430055-55a7693a-f00b-4b5e-b69e-840ff6301b48.png" width="25%" height="25%">  
+   <img src="https://user-images.githubusercontent.com/5088135/127430055-55a7693a-f00b-4b5e-b69e-840ff6301b48.png" width="40%" height="40%">  
   インポータの設定については後述の「[インポータの設定](#Setting-Import)」を参照ください。  
 
 1. インポータのウィンドウ内にある「Import」のボタンを押すと、インポートするテクスチャを選択するためのファイルダイアログが開きますので、始めに用意したインポートする256色のPNG画像を選択します。  
