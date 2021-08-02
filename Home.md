@@ -1,4 +1,4 @@
-![ics_logo](https://user-images.githubusercontent.com/5088135/127095712-2b997e8f-975a-4b53-8f53-5949fb432911.png)
+![ics_logo](https://user-images.githubusercontent.com/5117608/127815956-ae08532b-4646-4dd0-b0b6-c43c1d81e43e.png)
 
 ## <a name="about">概要
 
