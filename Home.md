@@ -110,8 +110,7 @@ Issue の投稿内容は即時**一般公開**されますので、個人情報�
 - 投稿する  
 Titleにバージョン番号(vX.X.X) と概要を記入し、Leave a comment に詳細を記入します。  
 [Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/OPTPiX/IndexColorShaderForUnity/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
-![New Issueボタン](https://user-images.githubusercontent.com/5088135/127095480-3f442b22-f16d-45fe-b519-4eda52347cb9.png)
+  - <a href="https://github.com/OPTPiX/IndexColorShaderForUnity/issues/" target="_blank">こちらのリンクからIssuesページを開き</a><img src="https://user-images.githubusercontent.com/5117608/127815317-11a973d8-7ee9-4a2e-a6ac-0b6c23939bfb.png" height="32"> ボタンを押すと投稿フォームが開きます。  
 
 - 再現データの送付について
   - ウェブテクノロジの専用メールアドレス `github-optpix@webtech.co.jp` 宛てにファイル添付で送付していただくか、任意のクラウドストレージにアップロードされたURLをお送りください。
