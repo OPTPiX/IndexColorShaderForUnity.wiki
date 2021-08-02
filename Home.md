@@ -18,6 +18,11 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 複数のパレットを用意し、キャラクタ毎に色を替える例です。  
 <img src="https://user-images.githubusercontent.com/5088135/127124059-4d54cee2-d21d-43b8-8da4-617904664665.png" width="40%" height="40%">
 
+- パレットの内容
+  - ![2021-08-02_12h52_32](https://user-images.githubusercontent.com/5117608/127802423-058a12fe-51d0-4a7e-a774-cf28edc4953c.png)
+  - ![2021-08-02_12h51_37](https://user-images.githubusercontent.com/5117608/127802440-6bdcb85f-e17d-4c75-8b48-0aee2a50b5b4.png)
+  - ![2021-08-02_12h58_10](https://user-images.githubusercontent.com/5117608/127802559-40c69aab-2c5d-4a1f-9d45-84653d4127a8.png)
+
 #### パレット間のトランジション
 
 パレットのカラー値を線形補間で滑らかに変化させています。  
