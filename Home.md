@@ -1,4 +1,4 @@
-![ics_logo](https://user-images.githubusercontent.com/5088135/127829305-30c593c3-2742-4ea1-a3a2-787abf366f69.png)
+<img width="630" alt="ics_logo_darkmode@2x" src="https://user-images.githubusercontent.com/5088135/127950663-bd7ba9b2-1664-4cd2-9c10-436c682a3ad3.png">
 
 ## <a name="about">概要
 
