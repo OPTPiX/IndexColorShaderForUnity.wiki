@@ -26,7 +26,7 @@ ICS機能の中核クラスを使用するための、最小コードは下記�
 ※下記コードの前提は下記になります。  
   - DataPaletteは、インスペクタから設定されます。
   - このスクリプトが付与されるGameObjectに、MeshFilterが付いており、MeshFilterのメッシュにはQuadが設定されています。
-  - このスクリプトが付与されるGameObjectに、MeshRendererが付いており、MeshRendererにはICSでのテクスチャのインポート時に作成されたマテリアルが設定されています。  
+  - このスクリプトが付与されるGameObjectに、MeshRendererが付いており、MeshRendererにはICSでのテクスチャーのインポート時に作成されたマテリアルが設定されています。  
 
 ```cs
 public class FooBar : MonoBehaviour
@@ -64,7 +64,7 @@ public class FooBar : MonoBehaviour
   - TableGameObjectは、インスペクタから登録されているものとします。
   - それぞれの描画を担当するGameObject（TableGameObjectに登録されるGameObject群）には、ICSを操作するためのスクリプトは付けないものとします。  
   - それぞれの描画を担当するGameObjectには、MeshFilterが付いており、MeshFilterのメッシュにはQuadが設定されています。
-  - それぞれの描画を担当するGameObjectには、MeshRendererが付いており、MeshRendererにはICSでのテクスチャのインポート時に作成されたマテリアルが設定されています。  
+  - それぞれの描画を担当するGameObjectには、MeshRendererが付いており、MeshRendererにはICSでのテクスチャーのインポート時に作成されたマテリアルが設定されています。  
 
 ```cs
 public class Integrated_FooBar : MonoBehaviour
