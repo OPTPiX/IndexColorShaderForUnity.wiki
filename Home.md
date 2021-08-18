@@ -71,7 +71,7 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 本プログラムのライセンスについては[LICENSE](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/master/LICENSE)をご覧ください。  
 
-OPTPiX IndexColorShader for Unity を組み込んたUnityプロジェクトをリリースする場合は、ご連絡をお願いいたします。  
+**OPTPiX IndexColorShader for Unity を組み込んたUnityプロジェクトをリリースする場合は、ご連絡をお願いいたします。**  
 [ご連絡はこちらから](https://ssl.webtech.co.jp/form/inquiry_parse.php?ics)  
 不定期で実施するアンケート等にご協力いただければ幸いです。
 
