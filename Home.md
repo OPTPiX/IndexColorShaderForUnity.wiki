@@ -71,6 +71,10 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 本プログラムのライセンスについては[LICENSE](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/master/LICENSE)をご覧ください。  
 
+OPTPiX IndexColorShader for Unity を組み込んたUnityプロジェクトをリリースする場合は、ご連絡をお願いいたします。  
+[ご連絡はこちらから](https://ssl.webtech.co.jp/form/inquiry_parse.php?ics)  
+不定期で実施するアンケート等にご協力いただければ幸いです。
+
 ## <a name="environment">Unity Editor の動作環境
 
 - Unity 2019 LTS (2019.4.22f1で動作確認済みです)
@@ -79,6 +83,10 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 ※1) テクスチャインポータがネイティブプラグインで実装されておりmacOS固有の対応が必要になるため、初版はWindowsのみの先行リリースとさせていただきました。
 
 ## <a name="download">ダウンロード
+
+OPTPiX IndexColorShader for Unity を継続的にアップデートするため、不定期でアンケートを予定しています。  
+本プロジェクトにご協力いただける方は、メールアドレスをお知らせください。  
+[メールアドレスのご登録](https://docs.google.com/forms/d/19THTeE0UWoFwT_9QnpeSpV52OZ0iHb425I82JkRnjKY/)
 
 #### 最新のソースファイル
 
