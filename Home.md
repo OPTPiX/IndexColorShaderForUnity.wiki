@@ -1,4 +1,4 @@
-<img width="630" alt="ics_no_vortex" src="https://user-images.githubusercontent.com/5088152/135583779-8f33c068-fbad-48fe-8f5b-b57352462b30.png">
+<img width="630" alt="ics_no_vortex" src="https://user-images.githubusercontent.com/5088152/135590511-6e6afff4-8a73-4dea-a288-851934f7868c.png">
 
 ## <a name="about">概要
 
