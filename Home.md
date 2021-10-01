@@ -1,4 +1,4 @@
-<img width="630" alt="ics_logo_darkmode@2x" src="https://user-images.githubusercontent.com/5088135/127950663-bd7ba9b2-1664-4cd2-9c10-436c682a3ad3.png">
+<img width="630" alt="ics_no_vortex" src="https://user-images.githubusercontent.com/5088152/135580457-5f17b711-f06b-4b45-8a20-d283f98df320.png">
 
 ## <a name="about">概要
 
@@ -134,8 +134,8 @@ Titleにバージョン番号(vX.X.X) と概要を記入し、Leave a comment �
 
 ========================================================
 
-株式会社ウェブテクノロジ  
-https://www.webtech.co.jp/  
-Copyright(C) Web Technology Corp.  
+株式会社ＣＲＩ・ミドルウェア
+https://www.cri-mw.co.jp/
+Copyright © CRI Middleware Co., Ltd.
 
 ========================================================
