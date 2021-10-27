@@ -22,7 +22,7 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 1. パレットチェンジによる色変えができる。(後述の[デモ](Home#demo)を参照)
 1. OpenGL ES2までしかサポートしない旧いハードウェアでも描画が可能。
 
-現在[詳細ページ](https://webtech.co.jp/products/index.html)を準備中です。
+#### [製品ページはこちらです。](https://webtech.co.jp/indexcolorshader/)
 
 ### ダイレクトカラーからインデックスカラーに変換するツール
 
