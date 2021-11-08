@@ -100,7 +100,7 @@ OPTPiX IndexColorShader for Unity を継続的にアップデートするため�
 
 macOS Catalina 以降で .unitypackage または zip形式でダウンロードした場合、セキュリティ警告が表示されるため導入手順が複雑化します。  
 このため、クローンによる取得を強く推奨しております。  
-ダウンロードによる取得の手順についてはこちらを参照ください。
+ダウンロードによる取得の手順については[こちら](HowToInstallArchiveOnMac)を参照ください。
 
 #### <a name="sample">サンプル
 
