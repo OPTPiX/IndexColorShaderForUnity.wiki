@@ -27,9 +27,9 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 ### ダイレクトカラーからインデックスカラーに変換するツール
 
 インデックスカラーの画質は減色エンジンの性能に大きく左右されます。  
-[OPTPiX ImageStudio](https://webtech.co.jp/imagestudio/) では高品質な減色はもちろん、重要領域の指定といったアドバンスドな機能もサポートします。  
+[OPTPiX ImageStudio](https://www.webtech.co.jp/imagestudio/) では高品質な減色はもちろん、重要領域の指定といったアドバンスドな機能もサポートします。  
 インデックスカラーの品質、有用性を確かめるために是非一度お試しください。
-[詳しくはこちら](https://webtech.co.jp/imagestudio/evaluate.html)
+[詳しくはこちら](https://www.webtech.co.jp/imagestudio/evaluate.html)
 
 ## <a name="demo">デモ
 
