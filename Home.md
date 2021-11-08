@@ -78,10 +78,8 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 ## <a name="environment">Unity Editor の動作環境
 
-- Unity 2019 LTS (2019.4.22f1で動作確認済みです)
-- OS: v1.0 では Windowsのみ対応しています。macOSは追って対応予定です(※1)。
-
-※1) テクスチャーインポーターがネイティブプラグインで実装されておりmacOS固有の対応が必要になるため、初版はWindowsのみの先行リリースとさせていただきました。
+- Unity 2019 LTS (2019.4.22f1, 2019.4.32f1, で動作確認済みです)
+- OS: v1.0.1 で Windows/Mac 両プラットフォームに対応しました。
 
 ## <a name="download">ダウンロード
 
@@ -91,9 +89,18 @@ OPTPiX IndexColorShader for Unity を継続的にアップデートするため�
 
 #### 最新のソースファイル
 
-- [UnityPackage形式](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/main/ICS_for_Unity_v1.0.00.unitypackage?raw=true)
+- クローン (Macではこちらを推奨)
+   - https `git clone https://github.com/OPTPiX/IndexColorShaderForUnity.git`
+   - ssh `git clone git@github.com:OPTPiX/IndexColorShaderForUnity.git`
+- [UnityPackage形式](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/main/ICS_for_Unity.unitypackage?raw=true)
 - [zip形式](https://github.com/OPTPiX/IndexColorShaderForUnity/releases/latest) `Assets → Source code(zip)` をダウンロードしてください。
 - [リリース一覧](https://github.com/OPTPiX/IndexColorShaderForUnity/releases)
+
+**Mac版ではクローンによる取得を推奨します。**
+
+macOS Catalina 以降で .unitypackage または zip形式でダウンロードした場合、セキュリティ警告が表示されるため導入手順が複雑化します。  
+このため、クローンによる取得を強く推奨しております。  
+ダウンロードによる取得の手順についてはこちらを参照ください。
 
 #### <a name="sample">サンプル
 
