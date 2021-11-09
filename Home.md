@@ -89,17 +89,17 @@ OPTPiX IndexColorShader for Unity を継続的にアップデートするため�
 
 #### 最新のソースファイル
 
-- クローン (Macではこちらを推奨)
+- Clone (Macではこちらを推奨)
    - https `git clone https://github.com/OPTPiX/IndexColorShaderForUnity.git`
    - ssh `git clone git@github.com:OPTPiX/IndexColorShaderForUnity.git`
 - [UnityPackage形式](https://github.com/OPTPiX/IndexColorShaderForUnity/blob/main/ICS_for_Unity.unitypackage?raw=true)
 - [zip形式](https://github.com/OPTPiX/IndexColorShaderForUnity/releases/latest) `Assets → Source code(zip)` をダウンロードしてください。
 - [リリース一覧](https://github.com/OPTPiX/IndexColorShaderForUnity/releases)
 
-#### <a name="forMacUsers">macOS Catalina 以降で利用する場合はクローンで取得してください。
+#### <a name="forMacUsers">macOS Catalina 以降で利用する場合はCloneで取得してください。
 
 macOS Catalina 以降で .unitypackage または zip形式でダウンロードした場合、セキュリティ警告が表示されるため導入手順が複雑化します。  
-このため、クローンによる取得を強く推奨しております。  
+このため、Cloneによる取得を強く推奨しております。  
 ダウンロードによる取得の手順については[こちら](HowToInstallArchiveOnMac)を参照ください。
 
 #### <a name="sample">サンプル
