@@ -31,10 +31,12 @@ IndexColorShader for Unity（以降「ICS」）は以下の方法で使用しま
   コピーする前にUnityを終了させておくことを推奨します。  
   Unityのプロジェクト内のAssetsの直下に「IndexColorShader」のフォルダが置かれるようにコピーすることを推奨します。  
 
-#### 正常にインポートされたことを確認する。
+#### 正常にインストールされたことを確認する。
 
-1. Unityを起動して、プロジェクト内のAssetsの下に`IndexColorShader`が存在することを確認してください。  
-1. Unityの上部メニュー[Tools]の中に[IndexColorShader]の項目があれば、正常にICSがプロジェクトに組み込まれています。  
+Unity を起動してプロジェクトを開きます。  
+Unityの[Tools]メニューに[IndexColorShader]の項目があれば、ICSが組み込まれています。  
+存在しない場合、プロジェクト内のAssetsの下に`IndexColorShader`フォルダが存在することを確認してください。  
+フォルダが存在しない場合は、新規プロジェクトを作成し、上記のインストール手順を1.から再度お試しください。
 
 <br>
 
