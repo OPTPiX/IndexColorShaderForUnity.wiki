@@ -78,7 +78,7 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 ## <a name="environment">Unity Editor の動作環境
 
-- Unity 2019 LTS (2019.4.22f1, 2019.4.32f1, で動作確認済みです)
+- Unity 2021 LTS, 2020 LTS, 2019 LTS (2021.3.4f1, 2020.3.35f1, 2019.4.39f1で動作確認済み)
 - OS: v1.0.1 で Windows/Mac 両プラットフォームに対応しました。
 
 ## <a name="download">ダウンロード
