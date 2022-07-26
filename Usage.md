@@ -117,12 +117,12 @@ Unityの `Tools` メニューに `IndexColorShader` の項目があれば、ICS�
 ## プレハブを利用した表示方法
 
 1. インポート時にプレハブを作る設定にしておきます。  
-   ![2022-07-26_17h34_18](https://user-images.githubusercontent.com/5117608/180965578-736efdfe-89bf-4d8b-878b-4ff34ec2f67e.png)
+   <img src="https://user-images.githubusercontent.com/5117608/180965578-736efdfe-89bf-4d8b-878b-4ff34ec2f67e.png" width="50%" height="50%">
 1. 画像ファイルをインポートすると下記のフォルダに生成されます。  
-   icsui_ で始まるプレハブはUI用としてCanvasRendererが追加されており、icss_ で始まるものは Sprite用としてSpriteRenderer が追加されています。
-   ![2022-07-26_17h54_39](https://user-images.githubusercontent.com/5117608/180968292-f3bb8c11-99d5-4aa8-a485-484b849509ae.png)
+   icsui_ で始まるプレハブはUI用としてCanvasRendererが追加されており、icss_ で始まるものは Sprite用としてSpriteRenderer が追加されています。  
+   <img src="https://user-images.githubusercontent.com/5117608/180968292-f3bb8c11-99d5-4aa8-a485-484b849509ae.png" width="50%" height="50%">
 1. UI用プレハブは、Scene に Canvas を追加し、子オブジェクトとして配置することで表示され、Sprite用プレハブは任意の位置に追加することで表示されます。   
-   ![2022-07-26_18h06_39](https://user-images.githubusercontent.com/5117608/180969153-1a0562ff-b97e-4473-8728-434f087feebe.png)
+   <img src="https://user-images.githubusercontent.com/5117608/180969153-1a0562ff-b97e-4473-8728-434f087feebe.png" width="50%" height="50%">
 
 ----
 
