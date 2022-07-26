@@ -83,7 +83,7 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 ### <a name="platform">対象プラットフォーム
 
-OpenGL ES 2.0 以上に対応するGPUを搭載したハードウェア全般
+OpenGL ES 2.0 以上、及びプログラマブルシェーダーに対応したハードウェア。※Unityでビルドできるプラットフォームに限ります。
 
 ## <a name="download">ダウンロード
 
