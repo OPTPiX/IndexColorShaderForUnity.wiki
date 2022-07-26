@@ -5,6 +5,7 @@ IndexColorShader for Unity（以降「ICS」）は以下の方法で使用しま
 - [インストール方法](#Usage-Install)
 - [画像のインポート方法](#Usage-Import)
 - [インポートしたデータの表示方法](#Usage-Draw)
+- [プレハブを利用した表示方法](#Usage-Prefab)
 - [インポーターの設定](#Setting-Import)
 - [オブジェクトの描画サイズとカメラとの関係](#Usage-Scaling)
 - [その他（注意事項など）](#Other-PostScript)  
@@ -108,6 +109,20 @@ Unityの `Tools` メニューに `IndexColorShader` の項目があれば、ICS�
 このSpriteRendererを使った場合、SpriteRendererに設定したSpriteとTextureの「Pixels Per Unit」などの設定値も描画の大きさも絡んでくるため、通常のMeshRendererを使う場合とは（Transformの）Scaleの値が変わることに注意してください。  
 
 <br>
+
+----
+
+<a name="Usage-Prefab"></a>
+
+## プレハブを利用した表示方法
+
+1. インポート時にプレハブを作る設定にしておきます。  
+   ![2022-07-26_17h34_18](https://user-images.githubusercontent.com/5117608/180965578-736efdfe-89bf-4d8b-878b-4ff34ec2f67e.png)
+1. 画像ファイルをインポートすると下記のフォルダに生成されます。  
+   icsui_ で始まるプレハブはUI用としてCanvasRendererが追加されており、icss_ で始まるものは Sprite用としてSpriteRenderer が追加されています。
+   ![2022-07-26_17h54_39](https://user-images.githubusercontent.com/5117608/180968292-f3bb8c11-99d5-4aa8-a485-484b849509ae.png)
+1. UI用プレハブは、Scene に Canvas を追加し、子オブジェクトとして配置することで表示され、Sprite用プレハブは任意の位置に追加することで表示されます。   
+   ![2022-07-26_18h06_39](https://user-images.githubusercontent.com/5117608/180969153-1a0562ff-b97e-4473-8728-434f087feebe.png)
 
 ----
 
