@@ -1,5 +1,18 @@
 <img width="630" alt="ics_no_vortex" src="https://user-images.githubusercontent.com/5088152/135590511-6e6afff4-8a73-4dea-a288-851934f7868c.png">
 
+## サポート終了のお知らせ 
+
+本アセットは2023/12/01をもちまして株式会社ＣＲＩ・ミドルウェアによるアップデート、およびサポートを終了いたします。  
+これまでご意見をくださった皆様、実際にご利用いただいた皆様には心から御礼申し上げます。  
+
+サポートは終了しますが、当GitHubリポジトリの公開は当面継続していく予定です。  
+新たにクローン、フォーク等してご利用いただくことに制限はございません。  
+またプルリクエストを頂いた場合、内容を検証しマージを検討いたします。
+
+以上、ご理解、ご了承のほどよろしくお願い致します。  
+
+2023/11/16 更新
+
 ## <a name="about">概要
 
 OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカラーのテクスチャーを利用可能にするアセットです。  
@@ -74,7 +87,6 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 
 **OPTPiX IndexColorShader for Unity を組み込んたUnityプロジェクトをリリースする場合は、ご連絡をお願いいたします。**  
 [ご連絡はこちらから](https://ssl.webtech.co.jp/form/inquiry_parse.php?ics)  
-不定期で実施するアンケート等にご協力いただければ幸いです。
 
 ## <a name="environment">Unity Editor の動作環境
 
@@ -86,10 +98,6 @@ OPTPiX IndexColorShader for Unity (以下ICS) は Unity でインデックスカ
 OpenGL ES 2.0 以上、及びプログラマブルシェーダーに対応したハードウェア。※Unityでビルドできるプラットフォームに限ります。
 
 ## <a name="download">ダウンロード
-
-OPTPiX IndexColorShader for Unity を継続的にアップデートするため、不定期でアンケートを予定しています。  
-本プロジェクトにご協力いただける方は、メールアドレスをお知らせください。  
-[メールアドレスのご登録](https://docs.google.com/forms/d/19THTeE0UWoFwT_9QnpeSpV52OZ0iHb425I82JkRnjKY/)
 
 #### 最新のソースファイル
 
@@ -118,30 +126,18 @@ macOS Catalina 以降で .unitypackage または zip形式でダウンロード�
 
 ## <a name="support">サポート
 
+### 重要
+
+**2023/12/01をもちまして株式会社ＣＲＩ・ミドルウェアによるサポートは終了します。**
+
 ご質問・ご要望・不具合報告については[Issue](https://github.com/OPTPiX/IndexColorShaderForUnity/issues/)で受け付けております。  
 Issue の投稿内容は即時**一般公開**されますので、個人情報や機密情報を記載しないようご注意ください。    
 
 非公開のお問い合わせを希望される方は[こちら](https://ssl.webtech.co.jp/form/inquiry_parse.php?ics)からお寄せ下さい。
 
-### <a name="issue">ご質問・ご要望・不具合報告の投稿手順
-
-- **投稿前に**：GitHubのアカウントが必要です。  
-アカウントをお持ちでない場合、[こちらのGitHubチュートリアル](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
-
-- 投稿する  
-Titleにバージョン番号(vX.X.X) と概要を記入し、Leave a comment に詳細を記入します。  
-[Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/OPTPiX/IndexColorShaderForUnity/issues/" target="_blank">こちらのリンクからIssuesページを開き</a><img src="https://user-images.githubusercontent.com/5117608/127815317-11a973d8-7ee9-4a2e-a6ac-0b6c23939bfb.png" height="32"> ボタンを押すと投稿フォームが開きます。  
-
-- 再現データの送付について
-  - ウェブテクノロジの専用メールアドレス `github-optpix@webtech.co.jp` 宛てにファイル添付で送付していただくか、任意のクラウドストレージにアップロードされたURLをお送りください。
-  - <a href="mailto:github-optpix@webtech.co.jp?subject=[ICSforUnity]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーアンドペーストして下さい。">クリックするとメーラーが起動します。</a>  
-  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
-  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
-
 ## <a name="inquiry">お問い合わせ
 
-ご意見・ご質問は [お問い合わせページ](https://ssl.webtech.co.jp/form/inquiry_parse.php?ics)からお気軽にお寄せ下さい。
+[お問い合わせ](https://ssl.webtech.co.jp/form/inquiry_parse.php?ics)
 
 ========================================================
 
